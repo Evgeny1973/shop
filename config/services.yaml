@@ -17,7 +17,15 @@ services:
     # makes classes in src/ available to be used as services
     # this creates a service per class whose id is the fully-qualified class name
     App\:
-        resource: '../src/'
+        resource: '../src/*'
+        exclude:
+            - '../src/{DependencyInjection,Migrations,Tests,Kernel.php}'
+            - '../src/Model/Company/Entity'
+            - '../src/Model/Vacancy/Entity'
+
+    App\Model\Company\Entity\CompanyRepository: ~
+    App\Model\Vacancy\Entity\VacancyRepository: ~
+
 
     # add more service definitions when explicit configuration is needed
     # please note that last definitions always *replace* previous ones
