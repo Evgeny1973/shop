@@ -1,0 +1,85 @@
+{
+	"info": {
+		"_postman_id": "d5ce77e7-97df-4f51-a47c-c9247b307165",
+		"name": "Vacancies",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19409461"
+	},
+	"item": [
+		{
+			"name": "localhost:8000/vacancy/change_status",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"vacancyId\": \"03231a0b-352b-4e38-9d52-c5b497a86573\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8000/vacancy/change_status",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"vacancy",
+						"change_status"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8000/vacancies",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8000/vacancies",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"vacancies"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "localhost:8000/vacancy/show/03231a0b-352b-4e38-9d52-c5b497a86573",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8000/vacancy/show/03231a0b-352b-4e38-9d52-c5b497a86573",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"vacancy",
+						"show",
+						"03231a0b-352b-4e38-9d52-c5b497a86573"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
