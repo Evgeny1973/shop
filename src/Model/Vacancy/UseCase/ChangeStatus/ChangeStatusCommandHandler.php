@@ -15,9 +15,13 @@ final readonly class ChangeStatusCommandHandler
 
     public function handle(ChangeStatusCommand $command): void
     {
-        $vacancy = $this->vacancyRepository->get($command->vacancyId);
+        try {
+            $vacancy = $this->vacancyRepository->get($command->vacancyId);
 
-        $vacancy->changeStatus();
+            $vacancy->changeStatus();
+        } catch (\Throwable $e) {
+            throw new \Exception($e->getMessage());
+        }
 
         $this->em->flush();
     }

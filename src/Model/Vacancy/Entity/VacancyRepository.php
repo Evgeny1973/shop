@@ -25,4 +25,9 @@ final readonly class VacancyRepository
 
         return $vacancy;
     }
+
+    public function findAll(): array
+    {
+        return $this->repository->findAll();
+    }
 }
